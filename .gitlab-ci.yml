@@ -11,7 +11,7 @@ include:
       prefix: v
 
 check update:
-  image: registry.fsrv.services/fsrvcorp/container/debian-base:latest@sha256:a2e4d1b7eee6f582394612542084a37b58266b8d8e0a341b6db59c00ba32e925
+  image: registry.fsrv.services/fsrvcorp/container/debian-base:latest@sha256:6174a979068371d18248f4af8b1f7f40718e4a95191c549e9cb675e93a77f215
   stage: update-check
   rules:
     - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
@@ -31,7 +31,7 @@ check update:
       - data/*.json
 
 commit_update:
-  image: registry.fsrv.services/fsrvcorp/container/debian-base:latest@sha256:a2e4d1b7eee6f582394612542084a37b58266b8d8e0a341b6db59c00ba32e925
+  image: registry.fsrv.services/fsrvcorp/container/debian-base:latest@sha256:6174a979068371d18248f4af8b1f7f40718e4a95191c549e9cb675e93a77f215
   stage: update
   rules:
     - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
